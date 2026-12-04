@@ -1,0 +1,11 @@
+{
+  "playlistUri": "",
+  "playlistName": "",
+  "checkIntervalSeconds": 4,
+  "autoShuffle": true,
+  "repeatContext": true,
+  "skipAds": true,
+  "selectMode": "random",
+  "language": "en",
+  "pinnedPlaylists": []
+}

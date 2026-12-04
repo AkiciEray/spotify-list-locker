@@ -1,0 +1,34 @@
+# User-specific settings and logs
+config.json
+config.json.tmp
+guard.log
+guard.log.old
+listening-history.json
+local-library.json
+engine-state.json
+*.tmp
+*.bak
+*.bak.*
+_*.bak.ps1
+
+# Rust build output
+rust/target/
+rust/dist/
+
+# Linux beta configuration and logs
+linux/config.sh
+linux/*.log
+
+# Archives and shortcuts
+*.zip
+*.7z
+*.rar
+*.lnk
+
+# Editor / operating system
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

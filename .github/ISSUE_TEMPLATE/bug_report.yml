@@ -1,0 +1,90 @@
+name: Bug report
+description: Report a reproducible problem with Spotify List Locker
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please fill in as much detail as you can.
+        Do not include Spotify passwords, Client Secrets, access tokens, or
+        personal playlist IDs in a public issue.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in Settings or by running `./spotify-list-locker.sh --version` on Linux.
+      placeholder: "0.5"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux (beta)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: spotify-client
+    attributes:
+      label: Spotify client
+      options:
+        - Microsoft Store Spotify (Windows)
+        - Spotify desktop (Linux)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: account
+    attributes:
+      label: Spotify account
+      options:
+        - Free
+        - Premium
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact actions that trigger the problem.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Press ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log lines
+      description: Paste the relevant part of `guard.log`. Remove personal data first.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: I removed passwords, tokens, Client Secrets, and personal playlist IDs from this report.
+          required: true

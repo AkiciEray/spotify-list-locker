@@ -1,0 +1,25 @@
+[package]
+name = "spotify-list-locker"
+version = "0.5.0"
+edition = "2021"
+description = "Spotify List Locker - Rust edition"
+license = "MIT"
+
+[dependencies]
+eframe = { version = "0.27.2", default-features = false, features = ["default_fonts", "glow"] }
+raw-window-handle = "0.6"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+winapi = { version = "0.3", features = ["processthreadsapi", "shellapi", "winuser"] }
+
+[features]
+default = ["v05"]
+v02 = []
+v03 = ["v02"]
+v04 = ["v03"]
+v05 = ["v04"]
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+strip = true
